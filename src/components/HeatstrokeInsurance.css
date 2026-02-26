@@ -1,0 +1,725 @@
+/* ===== Page Layout ===== */
+.hs-page {
+  font-family: "Noto Sans JP", "Noto Sans", -apple-system, sans-serif;
+  background: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #333;
+  max-width: 768px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* ===== Header ===== */
+.hs-header {
+  border-bottom: 2px solid #bf0000;
+  padding: 0 16px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.hs-header__inner {
+  flex: 1;
+}
+
+.hs-header__nav {
+  display: flex;
+  align-items: center;
+}
+
+.hs-header__nav-link {
+  font-size: 12px;
+  color: #bf0000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hs-logo {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.hs-logo__icon {
+  display: block;
+}
+
+.hs-logo__divider {
+  width: 1px;
+  height: 14px;
+  background: #ccc;
+  margin: 0 6px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.hs-logo__text {
+  font-size: 14px;
+  font-weight: 700;
+  color: #bf0000;
+  font-family: "Noto Sans JP", sans-serif;
+}
+
+/* ===== Hero ===== */
+.hs-hero {
+  background: #f07800;
+  background: linear-gradient(135deg, #f07800 0%, #e65c00 100%);
+  padding: 24px 20px;
+  position: relative;
+  overflow: hidden;
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+}
+
+.hs-hero__content {
+  flex: 1;
+  z-index: 1;
+}
+
+.hs-hero__title {
+  font-size: 28px;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.hs-hero__badge {
+  font-size: 12px;
+  color: #fff;
+  line-height: 1.6;
+  background: rgba(255,255,255,0.25);
+  display: block;
+  padding: 3px 8px;
+  border-radius: 3px;
+  margin-bottom: 4px;
+}
+
+.hs-hero__badge strong {
+  font-weight: 900;
+  font-size: 14px;
+}
+
+.hs-hero__art {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 160px;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hs-hero__sun {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffe066 60%, #ffb800 100%);
+  opacity: 0.85;
+}
+
+.hs-hero__family {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 140px;
+  height: 140px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 8px 0 0 0;
+}
+
+/* ===== Section label ===== */
+.hs-section-label {
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  padding: 20px 16px 12px;
+}
+
+/* ===== Tabs ===== */
+.hs-tabs {
+  display: flex;
+  border-bottom: 2px solid #e0e0e0;
+  margin: 0 16px;
+}
+
+.hs-tab {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 10px 0;
+  font-size: 14px;
+  color: #888;
+  cursor: pointer;
+  font-family: inherit;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+}
+
+.hs-tab--active {
+  color: #bf0000;
+  border-bottom-color: #bf0000;
+  font-weight: 700;
+}
+
+/* ===== Product detail button ===== */
+.hs-product-btn-row {
+  display: flex;
+  justify-content: flex-end;
+  padding: 12px 16px 4px;
+}
+
+.hs-product-btn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ===== Form ===== */
+.hs-form {
+  padding: 8px 16px 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hs-form__note {
+  font-size: 11px;
+  color: #686868;
+  line-height: 1.6;
+}
+
+.hs-form__required {
+  color: #bf0000;
+  margin-right: 2px;
+}
+
+.hs-form__select-display {
+  flex: 1;
+  font-size: 14px;
+  color: #333;
+  padding: 12px 40px 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.hs-form__row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hs-form__label {
+  font-size: 13px;
+  color: #333;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.hs-form__select-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hs-form__select {
+  width: 100%;
+  padding: 12px 40px 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #333;
+  appearance: none;
+  font-family: inherit;
+  background: #fff;
+  cursor: pointer;
+}
+
+.hs-form__select-wrap svg {
+  position: absolute;
+  right: 14px;
+  pointer-events: none;
+}
+
+.hs-form__hint {
+  font-size: 11px;
+  color: #888;
+}
+
+.hs-form__hint--warning {
+  background: #fff3cd;
+  color: #856404;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+/* ===== Plan card subtitle & coverage label ===== */
+.hs-plan-card__subtitle {
+  font-size: 11px;
+  color: #888;
+  margin: 2px 0 6px;
+}
+
+.hs-plan-card__coverage-label {
+  font-size: 11px;
+  color: #686868;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+/* ===== Plan cards ===== */
+.hs-plans {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hs-plan-card {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 14px 16px;
+  cursor: pointer;
+  display: block;
+  transition: border-color 0.15s;
+}
+
+.hs-plan-card--selected {
+  border-color: #bf0000;
+  background: #fff8f8;
+}
+
+.hs-plan-card__radio {
+  display: none;
+}
+
+.hs-plan-card__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hs-plan-card__title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hs-plan-card__radio-circle {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #e0e0e0;
+  display: inline-block;
+  flex-shrink: 0;
+  position: relative;
+  background: #fff;
+}
+
+.hs-plan-card--selected .hs-plan-card__radio-circle {
+  border-color: #bf0000;
+  background: #bf0000;
+}
+
+.hs-plan-card--selected .hs-plan-card__radio-circle::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.hs-plan-card__name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #333;
+}
+
+.hs-plan-card__badge {
+  background: #bf0000;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin-left: 4px;
+}
+
+.hs-plan-card__detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.hs-plan-card__detail-label {
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.hs-plan-card__detail-value {
+  color: #333;
+  font-weight: 500;
+}
+
+/* ===== Help icon button ===== */
+.help-icon-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+
+/* ===== Product detail section ===== */
+.hs-product-detail {
+  padding: 24px 16px 40px;
+  background: #fafafa;
+  border-top: 1px solid #e0e0e0;
+}
+
+.hs-product-detail__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* ===== Pricing table ===== */
+.hs-pricing-table-wrap {
+  overflow-x: auto;
+  margin-bottom: 24px;
+}
+
+.hs-pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.hs-pricing-table th,
+.hs-pricing-table td {
+  border: 1px solid #e0e0e0;
+  padding: 8px 10px;
+  text-align: center;
+  color: #333;
+}
+
+.hs-pricing-table th {
+  background: #f5f5f5;
+  font-weight: 700;
+}
+
+.hs-pricing-table th:first-child,
+.hs-pricing-table td:first-child {
+  text-align: left;
+}
+
+.hs-pricing-table__section-header td {
+  background: #f0f0f0;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ===== Coverage sections ===== */
+.hs-coverage-section {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.hs-coverage__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.hs-coverage__amount {
+  font-size: 20px;
+  font-weight: 900;
+  color: #bf0000;
+  margin-bottom: 12px;
+}
+
+.hs-coverage__image-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.hs-coverage__image {
+  width: 100px;
+  height: 80px;
+  border-radius: 8px;
+  background: #ffe9d0;
+}
+
+.hs-coverage__image--drip {
+  background: linear-gradient(135deg, #ffe9d0, #ffd3a8);
+  position: relative;
+}
+
+.hs-coverage__image--hospital {
+  background: linear-gradient(135deg, #d0e8ff, #a8d0ff);
+}
+
+.hs-coverage__desc {
+  font-size: 12px;
+  color: #4d4d4d;
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* ===== Disclaimer & Conditions ===== */
+.hs-disclaimer {
+  font-size: 11px;
+  color: #686868;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.hs-conditions {
+  font-size: 11px;
+  color: #686868;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.hs-conditions p {
+  padding-left: 1em;
+  text-indent: -1em;
+}
+
+.hs-faq-link {
+  display: block;
+  font-size: 13px;
+  color: #bf0000;
+  text-decoration: underline;
+  margin-bottom: 24px;
+}
+
+.hs-footer-legal {
+  font-size: 10px;
+  color: #888;
+  line-height: 1.8;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 16px;
+}
+
+.hs-footer-legal p {
+  margin-bottom: 8px;
+}
+
+.hs-pricing-table__label-wrap {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+}
+
+/* ===== Footer ===== */
+.hs-footer {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 768px;
+  background: #fff;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  z-index: 100;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.06);
+}
+
+.hs-footer__price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.hs-footer__price-label {
+  font-size: 10px;
+  color: #555;
+  line-height: 1.4;
+}
+
+.hs-footer__price {
+  font-size: 22px;
+  font-weight: 900;
+  color: #333;
+}
+
+.hs-footer__price-unit {
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.hs-footer__cta {
+  background: #bf0000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ===== Responsive tablet ===== */
+@media (min-width: 600px) {
+  /* Hero */
+  .hs-hero {
+    padding: 32px 40px;
+    min-height: 220px;
+  }
+
+  .hs-hero__title {
+    font-size: 36px;
+  }
+
+  .hs-hero__sun {
+    width: 80px;
+    height: 80px;
+    right: 30px;
+    top: 24px;
+  }
+
+  /* Section label */
+  .hs-section-label {
+    padding: 24px 40px 14px;
+  }
+
+  /* Tabs */
+  .hs-tabs {
+    margin: 0 40px;
+  }
+
+  /* Product button row */
+  .hs-product-btn-row {
+    padding: 12px 40px 4px;
+  }
+
+  /* Form - 2-column grid for each row */
+  .hs-form {
+    padding: 12px 40px 110px;
+    gap: 16px;
+  }
+
+  .hs-form__row {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    grid-template-rows: auto auto;
+    align-items: start;
+    gap: 0 16px;
+  }
+
+  .hs-form__label {
+    padding-top: 14px;
+    font-size: 14px;
+    grid-row: 1 / span 3;
+  }
+
+  .hs-form__row > .hs-form__select-wrap,
+  .hs-form__row > .hs-form__multi-select {
+    grid-column: 2;
+  }
+
+  .hs-form__hint {
+    grid-column: 2;
+    margin-top: 4px;
+  }
+
+  /* Plan cards - 3 columns side by side */
+  .hs-form__row:has(.hs-plans) {
+    display: block;
+  }
+
+  .hs-form__row:has(.hs-plans) .hs-form__label {
+    padding-top: 0;
+    margin-bottom: 10px;
+  }
+
+  .hs-plans {
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  .hs-plan-card {
+    flex: 1;
+  }
+
+  /* Product detail */
+  .hs-product-detail {
+    padding: 28px 40px 48px;
+  }
+
+  .hs-product-detail__title {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  /* Coverage sections - 2 columns */
+  .hs-coverage-sections-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .hs-coverage-section {
+    margin-bottom: 0;
+  }
+
+  /* Footer */
+  .hs-footer {
+    padding: 14px 40px;
+  }
+
+  .hs-footer__price-label {
+    font-size: 12px;
+  }
+
+  .hs-footer__price {
+    font-size: 28px;
+  }
+
+  .hs-footer__cta {
+    padding: 14px 32px;
+    font-size: 15px;
+  }
+}

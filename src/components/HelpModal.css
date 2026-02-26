@@ -1,0 +1,124 @@
+.help-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 128px 0;
+}
+
+.help-modal {
+  background: #fff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 704px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.help-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 32px 16px 32px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.help-modal__title {
+  font-family: "Noto Sans JP", "Noto Sans", sans-serif;
+  font-size: 17.5px;
+  font-weight: 700;
+  color: #333;
+  letter-spacing: 0.05em;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.help-modal__close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.help-modal__body {
+  padding: 16px 32px 0 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.help-modal__text {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #4d4d4d;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+}
+
+.help-modal__note-box {
+  background: #f7f7f7;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.help-modal__note-text {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #333;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+.help-modal__footer {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 16px 0 24px;
+}
+
+.help-modal__btn {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 1.5;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  border: none;
+  min-width: 80px;
+}
+
+.help-modal__btn--primary {
+  background: #bf0000;
+  color: #fff;
+}
+
+.help-modal__btn--secondary {
+  background: #fff;
+  color: #bf0000;
+  border: 1px solid #bf0000;
+}
+
+@media (max-width: 768px) {
+  .help-modal {
+    max-width: 343px;
+    margin: 0 16px;
+  }
+
+  .help-modal-overlay {
+    padding: 128px 16px;
+  }
+}
