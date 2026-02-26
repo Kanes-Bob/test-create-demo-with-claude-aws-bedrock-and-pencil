@@ -13,7 +13,8 @@
     "@aws-sdk/client-bedrock-runtime": "^3.996.0",
     "@aws-sdk/credential-providers": "^3.996.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.13.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",

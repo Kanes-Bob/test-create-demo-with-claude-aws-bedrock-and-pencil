@@ -1,6 +1,11 @@
 import { useState } from "react";
 import { HelpModal } from "./HelpModal";
 import "./HeatstrokeInsurance.css";
+import logoImg from "../assets/logo.png";
+import kvSpImg from "../assets/kv_sp.png";
+import kvTabImg from "../assets/kv_tab.png";
+import img1 from "../assets/img1.png";
+import img2 from "../assets/img2.png";
 
 const MONTHLY_PLANS = [
   {
@@ -99,11 +104,7 @@ export function HeatstrokeInsurance() {
       <header className="hs-header">
         <div className="hs-header__inner">
           <a href="#" className="hs-logo">
-            <svg className="hs-logo__icon" width="60" height="18" viewBox="0 0 60 18" fill="none">
-              <text x="0" y="14" fontFamily="Arial, sans-serif" fontWeight="700" fontSize="13" fill="#BF0000">Rakuten</text>
-            </svg>
-            <span className="hs-logo__divider" />
-            <span className="hs-logo__text">楽天ほけん</span>
+            <img src={logoImg} alt="Rakuten 楽天ほけん" className="hs-logo__img" />
           </a>
         </div>
         <nav className="hs-header__nav">
@@ -113,14 +114,10 @@ export function HeatstrokeInsurance() {
 
       <main className="hs-main">
         <section className="hs-hero">
-          <div className="hs-hero__content">
-            <h1 className="hs-hero__title">熱中症の治療に<br />そなえよう</h1>
-            <p className="hs-hero__badge">熱中症による点滴・入院で保険金お支払い</p>
-            <p className="hs-hero__badge">午前<strong>９</strong>時までの決済で当日午前<strong>10</strong>時から保障スタート</p>
-          </div>
-          <div className="hs-hero__art" aria-hidden="true">
-            <div className="hs-hero__sun" />
-          </div>
+          <picture>
+            <source media="(min-width: 600px)" srcSet={kvTabImg} />
+            <img src={kvSpImg} alt="熱中症のほけん" className="hs-hero__img" />
+          </picture>
         </section>
 
         <p className="hs-section-label">ご希望の条件を選択してください</p>
@@ -312,25 +309,29 @@ export function HeatstrokeInsurance() {
 
             <div className="hs-coverage-sections-wrap">
             <div className="hs-coverage-section">
-              <h3 className="hs-coverage__title">治療保険金</h3>
-              <p className="hs-coverage__amount">{currentPlan.treatment.replace("/回", "")} <span>/ 回</span></p>
-              <div className="hs-coverage__image-wrap">
-                <div className="hs-coverage__image hs-coverage__image--drip" />
+              <div className="hs-coverage__title-row">
+                <h3 className="hs-coverage__title">治療保険金</h3>
+                <p className="hs-coverage__amount">{currentPlan.treatment.replace("/回", "")} <span>/ 回</span></p>
               </div>
               <p className="hs-coverage__desc">
                 日射または熱射による身体の障害を被り、医師の判断により日本国内の病院等で点滴治療を受けた場合に保険金をお支払いします。
               </p>
+              <div className="hs-coverage__image-wrap">
+                <img src={img1} alt="点滴治療" className="hs-coverage__image" />
+              </div>
             </div>
 
             <div className="hs-coverage-section">
-              <h3 className="hs-coverage__title">入院保険金</h3>
-              <p className="hs-coverage__amount">{currentPlan.hospitalization.replace("/回", "")} <span>/ 回</span></p>
-              <div className="hs-coverage__image-wrap">
-                <div className="hs-coverage__image hs-coverage__image--hospital" />
+              <div className="hs-coverage__title-row">
+                <h3 className="hs-coverage__title">入院保険金</h3>
+                <p className="hs-coverage__amount">{currentPlan.hospitalization.replace("/回", "")} <span>/ 回</span></p>
               </div>
               <p className="hs-coverage__desc">
                 日射または熱射による身体の障害を被り、その治療を目的とする継続した２日（１泊２日）以上の入院を開始（日本国内の病院等での入院に限ります。）した場合に保険金をお支払いします。
               </p>
+              <div className="hs-coverage__image-wrap">
+                <img src={img2} alt="入院" className="hs-coverage__image" />
+              </div>
             </div>
             </div>
 
